@@ -1,11 +1,11 @@
 {
- "version": "0.2.0",
- "notes": "The first release: token-free updates, the Checks row, real app icons, two design rounds, stress-test and bug-hunt fixes, better lists, and the keychain-blocked fix.",
- "pub_date": "2026-12-23T17:03:21Z",
+ "version": "0.2.1",
+ "notes": "Settings: updates need no sign-in. Echo checks the public releases with no token.",
+ "pub_date": "2026-12-23T17:23:12Z",
  "platforms": {
   "darwin-aarch64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQWR3akhIOWNWY1JnRG14aXoyYk13M2d2Q3d4bHNOelNidURaNUVzL1FneWtRQkhUMnIzdWl2cUVmakRkdnIxSDByZzNJL0x3RjQ1aHZWbkdMZkxmcVcwQU02Ri94Z0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ1Mzk0CWZpbGU6RWNoby5hcHAudGFyLmd6CjJHSnhxeDMxZVdLRmFBNkVOb1pXZ2NTcE1SY3ExbmM1cjdHZXVxZTNWc0wvSW9iZk5OK2dOczdsdEtIN1p4NElRQUJLUkRGeFk4eFVNZndFbDhlTURBPT0K",
-   "url": "https://github.com/vedang-patil-23/echo-releases/releases/download/v0.2.0/Echo.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQWR3akhIOWNWY2RGS1MvNU9nU2xyQnJmQVRIbldKYUxUYXh1anduVkNScUFuUXJoZ1VYWldPVWZYaXNCdjJWa3FOcGJPdFNqWVZSY1VZd29Ibng3djdwMGY1NEZzb1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2NTg1CWZpbGU6RWNoby5hcHAudGFyLmd6CmVveTIvelV6SHNLZHVjRG5hL0VOaGZFOE1oOHRWR0loTlNIYnBob2NtR013aXlac2FhTGt3dzlHWHQ3RlJOYXdwcFZGTzJlZWoySEI5eng5YVZSekJnPT0K",
+   "url": "https://github.com/vedang-patil-23/echo-releases/releases/download/v0.2.1/Echo.app.tar.gz"
   }
  }
 }
