@@ -1,11 +1,11 @@
 {
- "version": "0.2.3",
- "notes": "Updating Echo never restarts it while you have text typed into a box and left open.\nPicking a microphone now sticks, and you can say tool names by voice.\nMeetings and calls, Cleanup, and the dictation path behave more reliably, and learning and history work better.\nYour first day with Echo goes more smoothly, with a dozen small improvements along the way.\nAlso: the keychain prompt waits properly, the terminal's history setting is respected, and each release now comes with the Echo.dmg and an install page.",
- "pub_date": "2026-12-24T06:31:38Z",
+ "version": "0.2.4",
+ "notes": "When you fix a word in a Claude Code prompt before pressing Enter, Echo now notices the correction and offers it as a suggestion in Learn.",
+ "pub_date": "2026-12-24T07:06:05Z",
  "platforms": {
   "darwin-aarch64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQWR3akhIOWNWY1luaC9zTVIwM0dZZ2VXNW5mTEVCeGFVRDVmOXRrbEVNaGFmeGIxTzAxSkNpeW9kdzZxQWVnZGFwU0J0eDlsa3lFcS9iMnhsdjlQaXhVWUl1WXJKVlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkzODgzCWZpbGU6RWNoby5hcHAudGFyLmd6CnRtbDZ0eU1ZdWF0VVduanRJQ3pzR0h0MjJ1bnhSTjZDUkg0eHJlU08vOUhuNnpyVStwR1VUUzAvZkJXcUFzZHUyeC9YdmR0RHNsVUhydEZFT3Z1WUNRPT0K",
-   "url": "https://github.com/vedang-patil-23/echo-releases/releases/download/v0.2.3/Echo.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQWR3akhIOWNWY1RnK2QxRy8ybkVYN0V3UEdHTFpoalE5MnhDSTNHelZHSVVXSlBjMVNzNFVRWms3Q3BqZVFKMEhIZFFQMERsWjN5UEdSUmkyL3AyVGd6dFI2M045dXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk1OTM3CWZpbGU6RWNoby5hcHAudGFyLmd6Cnd0amVURlhOeGV6NjVGNy80QzFBSHlNUHFwaTRIYVVYQzFxVXFsUE1KZTVFdzk5SDNFZ3QyWVN6NXVQRUtBTUxEWlFuOG16NTZBd3lnMWNTV3JPSEFBPT0K",
+   "url": "https://github.com/vedang-patil-23/echo-releases/releases/download/v0.2.4/Echo.app.tar.gz"
   }
  }
 }
