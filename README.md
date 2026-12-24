@@ -3,7 +3,7 @@
 Echo turns your speech into text in any app on your Mac. Hold a key, talk, let go, and the words
 land where your cursor is. It uses Plivo for speech and, if you want it, Claude to tidy the text.
 
-**Apple silicon Macs only (M1 or later), macOS 13 or later.** The current version is 0.2.3.
+**Apple silicon Macs only (M1 or later), macOS 13 or later.** The current version is 0.2.4.
 
 ## Before you start
 
